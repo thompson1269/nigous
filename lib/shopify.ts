@@ -1,7 +1,7 @@
 // Shopify Storefront API Integration
 // This file handles all Shopify API calls for the storefront
 
-const SHOPIFY_STORE = 'blender-9894.myshopify.com';
+const SHOPIFY_STORE = 'psiv00-rx.myshopify.com';
 const SHOPIFY_STOREFRONT_TOKEN = process.env.NEXT_PUBLIC_SHOPIFY_STOREFRONT_TOKEN || '';
 
 interface ShopifyProduct {
