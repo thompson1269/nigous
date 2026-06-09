@@ -20,7 +20,7 @@ const products = [
     color: 'Ocean Blue',
     price: '39.99',
     image: '/photos1/1.png',
-    shopifyUrl: 'https://psiv00-rx.myshopify.com/products/portable-blender?variant=44840162721878',
+    shopifyUrl: 'https://blender-9894.myshopify.com/products/portable-electric-juicer-blender',
   },
   {
     id: 'rose-pink',
@@ -28,7 +28,7 @@ const products = [
     color: 'Rose Pink',
     price: '39.99',
     image: '/photos1/2.png',
-    shopifyUrl: 'https://psiv00-rx.myshopify.com/products/portable-blender?variant=44840164589654',
+    shopifyUrl: 'https://blender-9894.myshopify.com/products/portable-electric-juicer-blender',
   },
   {
     id: 'pearl-white',
@@ -36,7 +36,7 @@ const products = [
     color: 'Pearl White',
     price: '39.99',
     image: '/photos1/3.png',
-    shopifyUrl: 'https://psiv00-rx.myshopify.com/products/portable-blender?variant=44840164622422',
+    shopifyUrl: 'https://blender-9894.myshopify.com/products/portable-electric-juicer-blender',
   },
 ];
 
